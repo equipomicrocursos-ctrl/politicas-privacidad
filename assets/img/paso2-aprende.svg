@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Pantalla con video y matraz de laboratorio"><path d="M30 120 C20 50 90 10 160 18 C240 28 285 80 265 150 C250 205 150 215 90 200 C50 190 36 160 30 120Z" fill="#ffe58a"/>
+<rect x="40" y="36" width="190" height="124" rx="14" fill="#14213d"/><rect x="48" y="44" width="174" height="108" rx="8" fill="#1572ff"/>
+<circle cx="135" cy="98" r="30" fill="#fff"/><path d="M127 82 L127 114 L152 98Z" fill="#1572ff"/><rect x="100" y="160" width="70" height="12" fill="#14213d"/><rect x="82" y="170" width="106" height="9" rx="4" fill="#14213d"/>
+<g transform="translate(205 108) scale(.75)"><path d="M30 0 H62 V40 L92 105 Q98 122 82 122 H10 Q-6 122 0 105 L30 40Z" fill="#fff" stroke="#14213d" stroke-width="6" stroke-linejoin="round"/><path d="M14 82 H78 L92 105 Q98 122 82 122 H10 Q-6 122 0 105Z" fill="#2ad26b"/></g></svg>

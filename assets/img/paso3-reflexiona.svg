@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Bombillo y birrete que representan la reflexión sobre el aprendizaje"><path d="M30 120 C20 50 90 10 160 18 C240 28 285 80 265 150 C250 205 150 215 90 200 C50 190 36 160 30 120Z" fill="#d9ccff"/>
+<g stroke="#ffd02b" stroke-width="7" stroke-linecap="round"><path d="M150 14 V30"/><path d="M96 38 L108 50"/><path d="M204 38 L192 50"/><path d="M78 92 H94"/><path d="M206 92 H222"/></g>
+<circle cx="150" cy="92" r="46" fill="#ffd02b"/><path d="M130 92 Q150 70 170 92" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>
+<rect x="132" y="134" width="36" height="14" rx="4" fill="#14213d"/><rect x="138" y="150" width="24" height="10" rx="4" fill="#14213d"/>
+<g transform="translate(168 150)"><polygon points="50,0 100,22 50,44 0,22" fill="#14213d"/><path d="M22 36 V60 Q50 76 78 60 V36 L50 48Z" fill="#2a3a66"/><line x1="100" y1="22" x2="100" y2="58" stroke="#ff8a1f" stroke-width="4"/><circle cx="100" cy="62" r="5" fill="#ff8a1f"/></g></svg>

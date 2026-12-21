@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" role="img" aria-label="Escudo con candado que protege datos anonimizados">
+<path d="M70 300 C20 200 70 70 220 55 C370 40 470 130 440 250 C415 335 160 380 70 300Z" fill="#ffd02b"/>
+<g fill="#d3deef"><circle cx="110" cy="172" r="30"/><path d="M52 270 Q52 212 110 212 Q168 212 168 270Z"/></g>
+<text x="97" y="184" font-size="34" font-family="Outfit,Arial,Helvetica,sans-serif" font-weight="800" fill="#1572ff">?</text>
+<rect x="30" y="60" width="118" height="62" rx="12" fill="#fff"/><circle cx="58" cy="91" r="14" fill="#cfe0ff"/><rect x="82" y="78" width="52" height="8" rx="4" fill="#cfe0ff"/><rect x="82" y="96" width="36" height="8" rx="4" fill="#e3ecfb"/>
+<rect x="330" y="248" width="130" height="62" rx="12" fill="#fff"/><text x="345" y="288" font-size="26" font-family="Outfit,Arial,Helvetica,sans-serif" font-weight="800" fill="#7a4be0">#A7F3</text>
+<path d="M170 180 H210" stroke="#14213d" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>
+<path d="M290 70 L390 98 V190 Q390 262 290 306 Q190 262 190 190 V98Z" fill="#1572ff"/>
+<path d="M290 92 L370 114 V190 Q370 246 290 284 Q210 246 210 190 V114Z" fill="#3cc8e0" opacity=".45"/>
+<rect x="258" y="170" width="64" height="52" rx="10" fill="#ffd02b"/>
+<path d="M270 170 V152 Q270 126 290 126 Q310 126 310 152 V170" stroke="#ffd02b" stroke-width="12" fill="none"/>
+<circle cx="290" cy="192" r="8" fill="#14213d"/><rect x="286" y="194" width="8" height="16" rx="3" fill="#14213d"/>
+<circle cx="420" cy="80" r="9" fill="#fff" opacity=".8"/><circle cx="60" cy="330" r="12" fill="#2ad26b"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Lupa de detective sobre una molécula expuesta como obra de museo"><path d="M55 150 C35 70 120 22 210 38 C312 55 375 112 348 202 C326 274 222 288 140 272 C78 260 68 210 55 150Z" fill="#d9ccff"/>
+<rect x="52" y="42" width="180" height="180" rx="14" fill="#ffd02b"/><rect x="68" y="58" width="148" height="148" rx="8" fill="#fff7d6"/>
+<polygon points="142.0,86.0 181.8,109.0 181.8,155.0 142.0,178.0 102.2,155.0 102.2,109.0" fill="none" opacity="1" stroke="#1572ff" stroke-width="9" stroke-linejoin="round"/>
+<circle cx="142" cy="86" r="11" fill="#ff5a68"/><circle cx="182" cy="109" r="8" fill="#2ad26b"/><circle cx="102" cy="155" r="8" fill="#2ad26b"/>
+<rect x="105" y="226" width="74" height="14" rx="5" fill="#14213d"/>
+<circle cx="268" cy="150" r="62" fill="#bfe6ff" fill-opacity=".55" stroke="#14213d" stroke-width="13"/>
+<path d="M240 118 A38 38 0 0 1 272 104" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/>
+<line x1="313" y1="196" x2="358" y2="252" stroke="#14213d" stroke-width="20" stroke-linecap="round"/>
+<text x="318" y="82" font-size="64" font-family="Outfit,Arial,Helvetica,sans-serif" font-weight="800" fill="#ff5a68">?</text><text x="28" y="270" font-size="40" font-family="Outfit,Arial,Helvetica,sans-serif" font-weight="800" fill="#7a4be0" opacity=".8">?</text>
+</svg>

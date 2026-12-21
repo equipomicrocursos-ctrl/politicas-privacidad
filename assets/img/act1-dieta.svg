@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Plato de frutas y verduras junto a un celular que escanea la comida"><path d="M55 150 C35 70 120 22 210 38 C312 55 375 112 348 202 C326 274 222 288 140 272 C78 260 68 210 55 150Z" fill="#ffe58a"/>
+<path d="M70 182 H252 C252 238 216 264 161 264 C106 264 70 238 70 182Z" fill="#ff8a1f"/><rect x="62" y="172" width="198" height="15" rx="7" fill="#ffa94d"/>
+<circle cx="112" cy="150" r="38" fill="#ff5a68"/><ellipse cx="124" cy="108" rx="15" ry="7" transform="rotate(-30 124 108)" fill="#2ad26b"/><path d="M112 114 Q112 104 116 98" stroke="#14213d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="100" cy="140" rx="7" ry="11" fill="#fff" opacity=".35" transform="rotate(20 100 140)"/>
+<rect x="160" y="140" width="14" height="38" rx="6" fill="#7bc65a"/><circle cx="167" cy="128" r="22" fill="#2fb35a"/><circle cx="147" cy="138" r="16" fill="#2fb35a"/><circle cx="188" cy="138" r="16" fill="#2fb35a"/>
+<path d="M205 180 C200 130 230 106 266 110 C254 128 244 152 244 180Z" fill="#ffd02b"/><path d="M266 110 q8 -8 14 -2" stroke="#14213d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g transform="translate(290 52)"><rect width="86" height="156" rx="17" fill="#14213d"/><rect x="6" y="12" width="74" height="132" rx="10" fill="#e8f3ff"/>
+<g stroke="#1572ff" stroke-width="5" fill="none" stroke-linecap="round"><path d="M18 40 V28 H30"/><path d="M68 28 H56"/><path d="M68 28 V40"/><path d="M18 78 V90 H30"/><path d="M68 78 V90 H56"/></g>
+<circle cx="43" cy="60" r="12" fill="#ff5a68"/><rect x="18" y="104" width="12" height="28" rx="3" fill="#2ad26b"/><rect x="37" y="112" width="12" height="20" rx="3" fill="#ffd02b"/><rect x="56" y="98" width="12" height="34" rx="3" fill="#1572ff"/></g>
+</svg>

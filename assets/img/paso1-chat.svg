@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img" aria-label="Celular con una conversación de chat"><path d="M30 120 C20 50 90 10 160 18 C240 28 285 80 265 150 C250 205 150 215 90 200 C50 190 36 160 30 120Z" fill="#d6e8ff"/>
+<rect x="105" y="14" width="92" height="190" rx="18" fill="#14213d"/><rect x="112" y="30" width="78" height="158" rx="10" fill="#f3f8ff"/>
+<rect x="120" y="42" width="48" height="22" rx="10" fill="#fff" stroke="#d6e1f5" stroke-width="2"/><rect x="136" y="72" width="48" height="22" rx="10" fill="#2ad26b"/>
+<rect x="120" y="102" width="56" height="22" rx="10" fill="#fff" stroke="#d6e1f5" stroke-width="2"/><rect x="132" y="132" width="52" height="22" rx="10" fill="#2ad26b"/>
+<circle cx="225" cy="52" r="26" fill="#ffd02b"/><path d="M212 52 L222 62 L240 42" stroke="#14213d" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
